@@ -1,0 +1,1 @@
+Copyright, SkyOPG's development team 2020-2023
